@@ -1,0 +1,23 @@
+# Contexto del Proyecto
+
+- **Objetivo:** Frontend de una plataforma de alquiler vacacional.
+- Diseñado por un desarrollador frontend senior.
+- Diseño de las vistas por componentes reutilizables.
+- **Proyecto con Next.js 16 con Typescript, Tailwind CSS y App Router**
+- Organización por carpetas: "/app" para rutas, "/components" para las piezas de UI reutilizables, "/types" para interfaces de TypeScript.
+
+# Contexto de la Tarea
+
+## Vistas del Proyecto
+
+### 1. Página de Inicio (Home) "/"
+
+### 2. Página del Catálogo (resultados de búsqueda) "/catalogo"
+
+### 3. Vista de detalle de una habitación "rooms/[id]"
+
+#Contexto de Salida
+
+- Debe ser mobile-first. Diseñar primero viewport 375px
+- A partir de 768px adaptar a escritorio.
+- La navegación entre las tres páginas debe funcionar sin recargar el navegador.
