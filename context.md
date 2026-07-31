@@ -79,3 +79,34 @@
 - Cada componente vive en su propio archivo dentro de "/components", archivos individuales y con una unica responsabilidad.
 - Ningun componente supera las ~80 lineas de JSX + logica.
 - Todos los componentes estan definidos como "const" (componentes funcionales). Sin componente de clase.
+
+# Componentes e Interfaces Principales
+
+## Interfaces (types/index.ts)
+
+| Interfaz | Descripción |
+|---|---|
+| `Accommodation` | Representa un alojamiento completo: id, título, precio por noche, valoración, reseñas, ubicación, anfitrión, fotos, servicios y categoría. |
+| `Host` | Datos del anfitrión: nombre, avatar y años como anfitrión. |
+| `Amenity` | Servicio ofrecido: icono y etiqueta descriptiva. |
+| `Category` | Categoría de filtrado: id, etiqueta e icono. |
+| `SortOrder` | Tipo union `"asc" | "desc"` para ordenación por precio. |
+
+## Componentes (components/)
+
+| Componente | Descripción |
+|---|---|
+| `Navbar` | Barra de navegación superior con logo, campo de búsqueda e iconos de menú de usuario. |
+| `SearchBar` | Input de búsqueda con estado local (`useState`) que filtra tarjetas en tiempo real mientras el usuario escribe. |
+| `CategoryFilter` | Fila horizontal de filtros por categoría (Playa, Mansiones, Tendencias, etc.) con estado de categoría activa. |
+| `AccommodationCard` | Tarjeta individual de alojamiento: placeholder de foto, título, precio por noche y valoración con estrellas. Navega al detalle mediante `Link`. |
+| `AccommodationGrid` | Cuadrícula responsiva de tarjetas (1 columna en móvil, varias en escritorio). Muestra mensaje si no hay resultados. |
+| `LoadingSpinner` | Indicador de carga animado (spinner + texto "Cargando..."). |
+| `CatalogHeader` | Cabecera del catálogo: número de resultados y control de ordenación ascendente/descendente por precio. |
+| `MapPlaceholder` | Placeholder visual del mapa (recuadro gris con icono y texto "Mapa"). |
+| `PhotoGallery` | Galería de fotos con navegación Anterior/Siguiente usando estado local para el índice actual. |
+| `Rating` | Visualización de valoración con estrellas renderizadas y número opcional de reseñas. |
+| `HostInfo` | Fila de información del anfitrión: avatar placeholder, nombre y años como anfitrión. |
+| `AmenitiesGrid` | Cuadrícula de servicios ofrecidos con pares de icono + etiqueta. |
+| `BookingCard` | Tarjeta de reserva: precio por noche, contador de huéspedes (aumentar/reducir con rango) y botón CTA. |
+| `Breadcrumb` | Navegación de migas de pan con enlaces para volver entre páginas. |
