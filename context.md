@@ -71,7 +71,7 @@
 - Usar el componente "<Link>" de Next.js para toda la navegacion entre paginas.
 - Incluir un boton de "Volver" o un "breadcrumb" en la pagina de detalle que regrese al Catalogo.
 
-#Contexto de Salida
+# Contexto de Salida
 
 - Debe ser mobile-first. Diseñar primero viewport 375px
 - A partir de 768px adaptar a escritorio.
