@@ -4,6 +4,7 @@
 - Diseñado por un desarrollador frontend senior.
 - Diseño de las vistas por componentes reutilizables.
 - **Proyecto con Next.js 16 con Typescript, Tailwind CSS y App Router**
+- NO usuar librerias de componentes preconstruidas (ni shadcn, ni MUI, ni Ant Design, ni Chakra).
 - Organización por carpetas: "/app" para rutas, "/components" para las piezas de UI reutilizables, "/types" para interfaces de TypeScript.
 
 # Contexto de la Tarea
@@ -11,6 +12,12 @@
 ## Vistas del Proyecto
 
 ### 1. Página de Inicio (Home) "/"
+- Barra de navegación superior: logo, campo de búsqueda e iconos de menú de usuario.
+- El campo de búsqueda debe usar "useState" para guardar el texto escrito y filtrar las tarjetas visibles en tiempo real mientras el usuario escribe.
+    - La lista de tarjetas es el estado local - actualizala en cada pulsación.
+- Implementar fila horizontal de filtros por categoria debajo del navbar (icono+etiqueta: Playa, Mansiones, Tendencias, etc.). 
+    - Usar "useState" para guardar la categoria activa y resaltarla.
+- 
 
 ### 2. Página del Catálogo (resultados de búsqueda) "/catalogo"
 
